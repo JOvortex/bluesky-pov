@@ -272,7 +272,7 @@ export default function Home() {
               whose lib-brain do you wanna peek into?
             </p>
             <p className="text-sm mt-2 text-blue-400">
-              Try: jay.bsky.team, pfrazee.com, or any public Bluesky handle
+              Try: georgetakei.bsky.social, maddow.bsky.social, or any public Bluesky handle
             </p>
           </div>
         )}
